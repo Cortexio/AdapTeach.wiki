@@ -6,7 +6,7 @@ Represents a skill or piece of knowledge. The level of granularity can be very c
 
 An objective can have as many sub-objectives as needed. Also, a single fine-grained objective (Trigonometry) can be part of many coarser-grained objectives (Euclidean geometry, Game programming...), allowing the creation of transdisciplinary objectives.
 
-Every objective belongs to a single [[Category|Concepts#category]].
+Every objective belongs to a single [[Category|#category]].
 
 ## Assessment
 
