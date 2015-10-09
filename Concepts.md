@@ -26,6 +26,9 @@ To easily navigate through [[objectives|Concepts#learning-objective]], they are 
 
 Every category has a single parent, unless it is a Root category, in which case it has no parent.
 
+An example of a category tree :
+Computer Science > Programming > Java > Stream API
+
 ## Control Group
 
 One of the problems of MCQs is the learner's ability to remember the correct answer without necessarily understanding the reasoning behind it. This problem can be mitigated by creating a vast number of [[assessments|Concepts#assessment]] for every single [[objective|Concepts#learning-objective]], which is a very costly solution. Another way to solve the problem is to create several [[assessments|Concepts#assessment]] where the question is almost identical, but the correct answer is different.
