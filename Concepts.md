@@ -18,4 +18,19 @@ Every category has a single parent, unless it is a Root category, in which case 
 
 ## Assessment
 
-A quiz, MCQ, simulation... Any kind of activity which can prove a learner's ability to apply the knowledge or skill represented by an objective. Typically, it is a simple question for which the correct answer is not open to interpretation.
+A quiz, MCQ, simulation... any kind of activity which can prove a learner's ability to apply the knowledge or skill represented by an objective. Typically, it is a simple question for which the correct answer is not open to interpretation.
+
+Every assessment is related to :
+* one or more of assessed objectives
+* a list of prerequisites (which are themselves objectives)
+
+## Control Group
+
+One of the problems of MCQs is the learner's ability to remember the correct answer without necessarily understanding the reasoning behind it. This problem can be mitigated by creating a vast number of assessments for every single objective, which is a very costly solution. Another way to solve the problem is to create several assessments where the question is almost identical, but the correct answer is different.
+
+When creating assessments, a contributor has the option to arrange them into control groups. An assessment can be part of only one control group, and to be useful a control group needs at least two assessments.
+
+In practice, the only added value of a control group is to allow several assessments to be edited simultaneously.
+
+## Resource
+
