@@ -1,5 +1,3 @@
-# Concepts
-
 ## Learning Objective
 
 Represents a skill or piece of knowledge. The level of granularity can be very coarse (Object oriented programming in Java) or very fine (Implement a lazy Singleton in Java).
@@ -34,3 +32,4 @@ In practice, the only added value of a control group is to allow several assessm
 
 ## Resource
 
+Represents an external article, video, image... Simply put, a Resource is a link between one or more learning objectives (internal) and a URL (external). When a contributor creates a Resource, he is saying "This youtube video provides a great explanation for the knowledge represented by Objective XYZ". 
