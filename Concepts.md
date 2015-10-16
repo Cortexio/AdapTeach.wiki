@@ -14,7 +14,7 @@ Every assessment is related to :
 * one or more of assessed [[Items|Concepts#item]]
 * a list of prerequisites (which are themselves [[Items|Concepts#item]])
 
-[Discussion : can a prerequisite be an Objective ?]
+[Discussion : can an Objective be a prerequisite ?]
 
 ## Learning Objective
 
