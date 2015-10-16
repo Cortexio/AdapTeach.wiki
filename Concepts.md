@@ -14,6 +14,8 @@ Every assessment is related to :
 * one or more of assessed [[Items|Concepts#item]]
 * a list of prerequisites (which are themselves [[Items|Concepts#item]])
 
+[Discussion : can a prerequisite be an Objective ?]
+
 ## Learning Objective
 
 Represents a goal that a learner might want to achieve. It can be described as a list of [[Items|Concepts#item]], which model the knowledge and skills that are the expected outcome of the Objective.
