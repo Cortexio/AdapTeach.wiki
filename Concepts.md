@@ -1,26 +1,34 @@
 # Essential Concepts
 
-## Learning Objective
+## Item
 
-Represents a skill or piece of knowledge. The level of granularity can be very coarse (Object oriented programming in Java) or very fine (Implement a lazy Singleton in Java).
+Represents a fine-grained (ideally atomic) skill or piece of knowledge.
 
-An objective can have as many sub-objectives as needed. Also, a single fine-grained objective (Trigonometry) can be part of many coarser-grained objectives (Euclidean geometry, Game programming...), allowing the creation of transdisciplinary objectives.
-
-Every objective belongs to a single [[Category|Concepts#category]].
+Every Item belongs to a single [[Category|Concepts#category]].
 
 ## Assessment
 
-A quiz, MCQ, simulation... any kind of activity which can prove a learner's ability to apply the knowledge or skill represented by an [[objective|Concepts#learning-objective]]. Typically, it is a simple question for which the correct answer is not open to interpretation.
+A quiz, MCQ, simulation... any kind of activity which can prove a learner's ability to apply the knowledge or skill represented by an [[Item|Concepts#item]]. Typically, it is a simple question for which the correct answer is not open to interpretation.
 
 Every assessment is related to :
-* one or more of assessed [[objectives|Concepts#learning-objective]]
-* a list of prerequisites (which are themselves [[objectives|Concepts#learning-objective]])
+* one or more of assessed [[Items|Concepts#item]]
+* a list of prerequisites (which are themselves [[Items|Concepts#item]])
+
+## Learning Objective
+
+Represents a goal that a learner might want to achieve. It can be described as a list of [[Items|Concepts#item]], which model the knowledge and skills that are the expected outcome of the Objective.
+
+The level of granularity can be very coarse (Java Programming Basics) or quite fine (Declaring variables in Java).
+
+Each Objective can have as many sub-objectives as needed. One could visualize a tree with branches made of Objectives, and leaves made of [[Items|Concepts#item]].
+
+Also, a single fine-grained objective (Trigonometry) can be part of many coarser-grained objectives (Euclidean geometry, Game programming...), allowing the creation of transdisciplinary objectives.
 
 # Secondary Concepts
 
 ## Category
 
-To easily navigate through [[objectives|Concepts#learning-objective]], they are organized in categories. There are two kinds of categories :
+To easily navigate through [[Items|Concepts#item]], they are organized in categories. There are two kinds of categories :
 * Root categories (Computer Science, Math, Biology...)
 * Branch categories (Java programming, Sort algorithms...)
 
@@ -31,7 +39,7 @@ Computer Science > Programming > Java > Stream API
 
 ## Control Group
 
-One of the problems of MCQs is the learner's ability to remember the correct answer without necessarily understanding the reasoning behind it. This problem can be mitigated by creating a vast number of [[assessments|Concepts#assessment]] for every single [[objective|Concepts#learning-objective]], which is a very costly solution. Another way to solve the problem is to create several [[assessments|Concepts#assessment]] where the question is almost identical, but the correct answer is different.
+One of the problems of MCQs is the learner's ability to remember the correct answer without necessarily understanding the reasoning behind it. This problem can be mitigated by creating a vast number of [[assessments|Concepts#assessment]] for every single [[Item|Concepts#item]], which is a very costly solution. Another way to solve the problem is to create several [[assessments|Concepts#assessment]] where the question is almost identical, but the correct answer is different.
 
 When creating [[assessments|Concepts#assessment]], a contributor has the option to arrange them into control groups. An [[assessment|Concepts#assessment]] can be part of only one control group, and to be useful a control group needs at least two [[assessments|Concepts#assessment]].
 
@@ -39,4 +47,6 @@ In practice, the only added value of a control group is to allow several [[asses
 
 ## Resource
 
-Represents an external article, video, image... Simply put, a Resource is a link between one or more [[learning objectives|Concepts#learning-objective]] (internal) and a URL (external). When a contributor creates a Resource, he is saying "This youtube video provides a great explanation for the knowledge represented by [[Objective|Concepts#learning-objective]] XYZ". 
+Represents an external article, video, image... Simply put, a Resource is a link between one or more [[Items|Concepts#item]] (internal) and a URL (external). When a contributor creates a Resource, he is saying "This youtube video provides a great explanation for the knowledge represented by [[Item|Concepts#item]] XYZ".
+
+[Discussion : Should we allow Resources to be linked to Objectives too ?] 
