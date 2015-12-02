@@ -28,7 +28,7 @@ It can be described as a collection of [[Objectives|Concepts#learning-objective]
 
 The level of granularity can be very coarse (Java Programming Basics) or quite fine (Declaring variables in Java).
 
-Each Composite Objective can have as many sub-objectives as needed, which can be either [[Items|Concepts#item]] or [[Composite Objectives]]. One could visualize it as a tree with branches made of Composite Objectives, and leaves made of [[Items|Concepts#item]].
+Each Composite Objective can have as many sub-objectives as needed, which can be either [[Items|Concepts#item]] or Composite Objectives. One could visualize it as a tree with branches made of Composite Objectives, and leaves made of [[Items|Concepts#item]].
 
 Also, a single fine-grained Objective (Trigonometry) can be part of many coarser-grained objectives (Euclidean geometry, Game programming...), allowing the creation of transdisciplinary Objectives.
 
