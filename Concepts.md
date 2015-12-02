@@ -6,25 +6,31 @@ Represents a fine-grained (ideally atomic) skill or piece of knowledge.
 
 Every Item belongs to a single [[Category|Concepts#category]].
 
+An Item is a kind of [[Learning Objective|Concepts#learning-objective]]
+
 ## Assessment
 
 A quiz, MCQ, simulation... any kind of activity which can prove a learner's ability to apply the knowledge or skill represented by an [[Item|Concepts#item]]. Typically, it is a simple question for which the correct answer is not open to interpretation.
 
 Every assessment is related to :
 * one or more of assessed [[Items|Concepts#item]]
-* a list of prerequisites (which are themselves [[Items|Concepts#item]])
-
-[Discussion : can an Objective be a prerequisite ?]
+* a list of prerequisites (which are themselves [[Objectives|Concepts#learning-objective]])
 
 ## Learning Objective
 
-Represents a goal that a learner might want to achieve. It can be described as a list of [[Items|Concepts#item]], which model the knowledge and skills that are the expected outcome of the Objective.
+Represents a goal that a learner might want to achieve. There are two kinds of Objectives :
+* [[Items|Concepts#item]]
+* [[Composite Objectives|Concepts#composite-objective]]
+
+## Composite Objective
+
+It can be described as a collection of [[Objectives|Concepts#learning-objective]], which model the knowledge and skills that are the expected outcome of the Composite Objective.
 
 The level of granularity can be very coarse (Java Programming Basics) or quite fine (Declaring variables in Java).
 
-Each Objective can have as many sub-objectives as needed. One could visualize a tree with branches made of Objectives, and leaves made of [[Items|Concepts#item]].
+Each Composite Objective can have as many sub-objectives as needed, which can be either [[Items|Concepts#item]] or [[Composite Objectives]]. One could visualize it as a tree with branches made of Composite Objectives, and leaves made of [[Items|Concepts#item]].
 
-Also, a single fine-grained objective (Trigonometry) can be part of many coarser-grained objectives (Euclidean geometry, Game programming...), allowing the creation of transdisciplinary objectives.
+Also, a single fine-grained Objective (Trigonometry) can be part of many coarser-grained objectives (Euclidean geometry, Game programming...), allowing the creation of transdisciplinary Objectives.
 
 # Secondary Concepts
 
