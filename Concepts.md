@@ -24,7 +24,7 @@ Represents a goal that a learner might want to achieve. There are two kinds of O
 
 ## Composite Objective
 
-It can be described as a collection of [[Objectives|Concepts#learning-objective]], which model the knowledge and skills that are the expected outcome of the Composite Objective.
+A collection of [[Objectives|Concepts#learning-objective]], which model the knowledge and skills that compose the Composite Objective's learning outcome.
 
 The level of granularity can be very coarse (Java Programming Basics) or quite fine (Declaring variables in Java).
 
